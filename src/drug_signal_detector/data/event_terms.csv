@@ -1,0 +1,160 @@
+term,level,preferred_term
+headache,llt,Headache
+head pain,lay,Headache
+splitting head,lay,Headache
+pounding head,lay,Headache
+migraine,llt,Migraine
+sick headache,lay,Migraine
+throbbing one sided headache,lay,Migraine
+dizziness,llt,Dizziness
+dizzy,lay,Dizziness
+felt dizzy,lay,Dizziness
+lightheaded,lay,Dizziness
+light headed,lay,Dizziness
+woozy,lay,Dizziness
+seizure,llt,Seizure
+convulsion,llt,Seizure
+convulsed,lay,Seizure
+blacked out and shook,lay,Seizure
+fitting episode,lay,Seizure
+somnolence,llt,Somnolence
+drowsy,lay,Somnolence
+sleepy,lay,Somnolence
+drowsiness,lay,Somnolence
+tremor,llt,Tremor
+shaking,lay,Tremor
+shaky hands,lay,Tremor
+trembling,lay,Tremor
+nausea,llt,Nausea
+nauseous,lay,Nausea
+nauseated,lay,Nausea
+queasy,lay,Nausea
+sick to the stomach,lay,Nausea
+vomiting,llt,Vomiting
+throwing up,lay,Vomiting
+threw up,lay,Vomiting
+vomit,lay,Vomiting
+puking,lay,Vomiting
+diarrhoea,llt,Diarrhoea
+diarrhea,lay,Diarrhoea
+loose stools,lay,Diarrhoea
+runny stools,lay,Diarrhoea
+constipation,llt,Constipation
+constipated,lay,Constipation
+hard stools,lay,Constipation
+abdominal pain,llt,Abdominal pain
+stomach ache,lay,Abdominal pain
+stomach pain,lay,Abdominal pain
+belly pain,lay,Abdominal pain
+tummy ache,lay,Abdominal pain
+dyspepsia,llt,Dyspepsia
+indigestion,lay,Dyspepsia
+heartburn,lay,Dyspepsia
+acid reflux,lay,Dyspepsia
+rash,llt,Rash
+skin rash,lay,Rash
+red spots,lay,Rash
+broke out in a rash,lay,Rash
+pruritus,llt,Pruritus
+itching,lay,Pruritus
+itchy,lay,Pruritus
+itchy skin,lay,Pruritus
+urticaria,llt,Urticaria
+hives,lay,Urticaria
+welts,lay,Urticaria
+alopecia,llt,Alopecia
+hair loss,lay,Alopecia
+losing hair,lay,Alopecia
+thinning hair,lay,Alopecia
+dry skin,llt,Dry skin
+flaky skin,lay,Dry skin
+skin dryness,lay,Dry skin
+bruising,llt,Bruising
+bruise,lay,Bruising
+black and blue marks,lay,Bruising
+insomnia,llt,Insomnia
+trouble sleeping,lay,Insomnia
+unable to sleep,lay,Insomnia
+sleeplessness,lay,Insomnia
+anxiety,llt,Anxiety
+anxious,lay,Anxiety
+nervous,lay,Anxiety
+panicky,lay,Anxiety
+depressed mood,llt,Depressed mood
+low mood,lay,Depressed mood
+feeling down,lay,Depressed mood
+depressed,lay,Depressed mood
+irritability,llt,Irritability
+irritable,lay,Irritability
+short tempered,lay,Irritability
+snappy,lay,Irritability
+agitation,llt,Agitation
+agitated,lay,Agitation
+restless,lay,Agitation
+restlessness,lay,Agitation
+palpitations,llt,Palpitations
+racing heart,lay,Palpitations
+heart racing,lay,Palpitations
+heart pounding,lay,Palpitations
+chest pain,llt,Chest pain
+chest tightness,lay,Chest pain
+tight chest,lay,Chest pain
+oedema,llt,Oedema
+edema,lay,Oedema
+swelling,lay,Oedema
+swollen ankles,lay,Oedema
+hypertension,llt,Hypertension
+high blood pressure,lay,Hypertension
+raised blood pressure,lay,Hypertension
+dyspnoea,llt,Dyspnoea
+dyspnea,lay,Dyspnoea
+short of breath,lay,Dyspnoea
+shortness of breath,lay,Dyspnoea
+breathless,lay,Dyspnoea
+cough,llt,Cough
+coughing,lay,Cough
+dry cough,lay,Cough
+hacking cough,lay,Cough
+nasal congestion,llt,Nasal congestion
+stuffy nose,lay,Nasal congestion
+blocked nose,lay,Nasal congestion
+congested,lay,Nasal congestion
+myalgia,llt,Myalgia
+muscle pain,lay,Myalgia
+aching muscles,lay,Myalgia
+muscle aches,lay,Myalgia
+arthralgia,llt,Arthralgia
+joint pain,lay,Arthralgia
+achy joints,lay,Arthralgia
+sore joints,lay,Arthralgia
+back pain,llt,Back pain
+backache,lay,Back pain
+sore back,lay,Back pain
+muscle cramps,llt,Muscle cramps
+cramps,lay,Muscle cramps
+leg cramps,lay,Muscle cramps
+cramping legs,lay,Muscle cramps
+fatigue,llt,Fatigue
+tired,lay,Fatigue
+tiredness,lay,Fatigue
+exhausted,lay,Fatigue
+worn out,lay,Fatigue
+pyrexia,llt,Pyrexia
+fever,lay,Pyrexia
+feverish,lay,Pyrexia
+high temperature,lay,Pyrexia
+asthenia,llt,Asthenia
+weakness,lay,Asthenia
+weak,lay,Asthenia
+feeling weak,lay,Asthenia
+hyperhidrosis,llt,Hyperhidrosis
+sweating,lay,Hyperhidrosis
+night sweats,lay,Hyperhidrosis
+drenched in sweat,lay,Hyperhidrosis
+weight gain,llt,Weight gain
+gained weight,lay,Weight gain
+putting on weight,lay,Weight gain
+appetite decreased,llt,Appetite decreased
+loss of appetite,lay,Appetite decreased
+poor appetite,lay,Appetite decreased
+appetite loss,lay,Appetite decreased

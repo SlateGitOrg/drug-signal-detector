@@ -1,0 +1,41 @@
+preferred_term,organ_class
+Headache,Nervous system
+Migraine,Nervous system
+Dizziness,Nervous system
+Seizure,Nervous system
+Somnolence,Nervous system
+Tremor,Nervous system
+Nausea,Gastrointestinal
+Vomiting,Gastrointestinal
+Diarrhoea,Gastrointestinal
+Constipation,Gastrointestinal
+Abdominal pain,Gastrointestinal
+Dyspepsia,Gastrointestinal
+Rash,Skin
+Pruritus,Skin
+Urticaria,Skin
+Alopecia,Skin
+Dry skin,Skin
+Bruising,Skin
+Insomnia,Psychiatric
+Anxiety,Psychiatric
+Depressed mood,Psychiatric
+Irritability,Psychiatric
+Agitation,Psychiatric
+Palpitations,Cardiovascular
+Chest pain,Cardiovascular
+Oedema,Cardiovascular
+Hypertension,Cardiovascular
+Dyspnoea,Respiratory
+Cough,Respiratory
+Nasal congestion,Respiratory
+Myalgia,Musculoskeletal
+Arthralgia,Musculoskeletal
+Back pain,Musculoskeletal
+Muscle cramps,Musculoskeletal
+Fatigue,General
+Pyrexia,General
+Asthenia,General
+Hyperhidrosis,General
+Weight gain,General
+Appetite decreased,General
